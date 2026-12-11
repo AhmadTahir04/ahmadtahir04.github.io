@@ -32,8 +32,9 @@
     const phrases = [
       "Full-Stack Developer",
       "New-Grad 2027",
-      "Coursify Contributor",
-      "Ex-Hydro One Intern",
+      "Coursify Co-Founder",
+      "Ex-Hydro One SWE Intern",
+      "AI Systems Developer",
       "Python TA",
       "Car Enthusiast",
     ];

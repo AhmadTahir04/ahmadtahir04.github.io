@@ -6,9 +6,11 @@
   <title>Ahmad Tahir · Software Engineer</title>
   <meta name="description" content="Ahmad Tahir, Computer Science student at Queen's University and software engineer building reliable, useful things. Portfolio, experience, and projects." />
   <meta name="author" content="Ahmad Tahir" />
+  <link rel="canonical" href="https://ahmadtahir.com/" />
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ahmadtahir.com/" />
   <meta property="og:title" content="Ahmad Tahir · Software Engineer" />
   <meta property="og:description" content="Computer Science @ Queen's University. I build reliable, useful software." />
 
@@ -119,16 +121,17 @@
       <div class="prose reveal">
         <p>
           I'm a Computer Science student at <a href="https://www.queensu.ca/" target="_blank" rel="noreferrer">Queen's University</a>
-          (Software Design specialization), graduating in 2027. Most of what I do comes
-          down to building tools people actually reach for.
+          (Software Design specialization), graduating in 2027 and a 3x Dean's Honour List
+          recipient. Most of what I do comes down to building tools people actually reach for.
         </p>
         <p>
           Recently I spent 16 months at <span class="hl">Hydro One</span>, where working
           directly on <span class="hl">Ontario's power grid</span> was honestly one of the
-          coolest parts. On the side I help build
-          <a href="https://www.coursify.ca/" target="_blank" rel="noreferrer">Coursify</a>,
+          coolest parts. I also built AI banking tools at <span class="hl">Kaniq</span>, and I
+          co-founded <a href="https://www.coursify.ca/" target="_blank" rel="noreferrer">Coursify</a>,
           a course-planning platform now used by <span class="hl">5,400+</span> Queen's
-          students. I care about the details: clean code, clear docs, and shipping things
+          students. These days I'm building <span class="hl">ClinMotion</span>, a markerless
+          motion-capture pipeline for ACL rehab. I care about the details: clean code, clear docs, and shipping things
           that hold up in production.
         </p>
       </div>
@@ -136,14 +139,15 @@
       <div class="reveal">
         <p class="stack-label">Currently working with:</p>
         <ul class="stack-list">
+          <li>Python</li>
           <li>TypeScript</li>
           <li>React / Next.js</li>
           <li>Node.js</li>
-          <li>Python</li>
+          <li>FastAPI / FastMCP</li>
           <li>C++</li>
           <li>PostgreSQL / Supabase</li>
           <li>Redis</li>
-          <li>Docker</li>
+          <li>GCP / Docker</li>
         </ul>
       </div>
 
@@ -176,12 +180,13 @@
               Software Engineering Intern <span class="at">·</span>
               <a href="https://www.hydroone.com/" target="_blank" rel="noreferrer" class="entry-company">Hydro One</a>
             </h4>
-            <p class="entry-meta">Barrie / Toronto, ON</p>
+            <p class="entry-meta">Toronto, ON</p>
             <ul class="entry-points">
-              <li>Automated SCADA/EMS database release workflows with Perl + GitLab CI, cutting execution time from <strong>25 to 3 minutes</strong> and standardizing a release process now in production for 1+ year.</li>
-              <li>Built 25+ automated validation scripts for SCADA/EMS models, improving data quality and saving 10–15 minutes per ticketed task.</li>
-              <li>Wrote a Python package that converts EMS modeling requests into GE Source-ready import files, applying voltage-based rules and eliminating manual data prep.</li>
-              <li>Migrated a legacy FORTRAN dynamic line-rating codebase to C++, improving maintainability and removing single-expert dependency.</li>
+              <li>Reduced database release time by <strong>88%</strong> using Perl and GitLab CI/CD across production SCADA/EMS systems.</li>
+              <li>Developed 25+ Perl scripts that detect database modeling errors before production releases, saving <strong>30 min per task</strong>.</li>
+              <li>Engineered a Python data pipeline to automate EMS database imports and eliminate manual preparation.</li>
+              <li>Migrated FORTRAN code to C++ for dynamic line-rating software, improving maintainability.</li>
+              <li>Saved <strong>2 hours/day</strong> with Power BI dashboards automating operational reporting and high-priority ticket tracking.</li>
             </ul>
             <ul class="tags">
               <li>Perl</li><li>Python</li><li>C++</li><li>GitLab CI</li><li>Power BI</li><li>SCADA / EMS</li>
@@ -190,20 +195,42 @@
         </li>
 
         <li class="entry reveal">
+          <div class="entry-date">Mar 2026 – May 2026</div>
+          <div class="entry-body">
+            <h4 class="entry-title">
+              AI Systems Developer <span class="at">·</span>
+              <span class="entry-company">Kaniq</span>
+            </h4>
+            <p class="entry-meta">Remote</p>
+            <ul class="entry-points">
+              <li>Engineered a Python backend with integrations for 6 banks to help users find suitable accounts and credit cards.</li>
+              <li>Developed a FastMCP tool on GCP Cloud Run using Gemini to rank products by user needs and accounts.</li>
+              <li>Implemented Playwright scraping, Gemini enrichment, and MongoDB upserts for <strong>100+ banking products</strong>.</li>
+              <li>Integrated GCP Cloud Functions for catalog sync and GitHub Actions for CI, with <strong>1,245 pytest cases</strong>.</li>
+            </ul>
+            <ul class="tags">
+              <li>Python</li><li>FastMCP</li><li>Gemini</li><li>GCP Cloud Run</li><li>Playwright</li><li>MongoDB</li><li>Pytest</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="entry reveal">
           <div class="entry-date">May 2024 – Aug 2024</div>
           <div class="entry-body">
             <h4 class="entry-title">
-              Product Engineering Intern <span class="at">·</span>
+              AI Engineering Intern <span class="at">·</span>
               <span class="entry-company">SellStatic</span>
             </h4>
             <p class="entry-meta">Toronto, ON</p>
             <ul class="entry-points">
-              <li>Built full-stack web apps on the MERN stack, adding application-level caching for frequently requested data to cut redundant requests and speed up retrieval.</li>
-              <li>Wrote end-to-end Selenium suites covering the majority of critical workflows, improving regression reliability across key user flows.</li>
+              <li>Built a GCP-hosted generative AI pipeline for static and video ads, reducing creative production time by <strong>80%</strong>.</li>
+              <li>Optimized React/Node.js applications with API caching, reducing redundant backend requests by <strong>40%</strong>.</li>
+              <li>Engineered Java/Spring Boot REST APIs to handle concurrent AI requests and manage creative assets.</li>
+              <li>Implemented 30+ Selenium end-to-end tests and supported AWS deployments to improve release reliability.</li>
               <li>Translated Figma and Webflow prototypes into responsive, reusable interfaces, collaborating with designers to improve usability on desktop and mobile.</li>
             </ul>
             <ul class="tags">
-              <li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Selenium</li><li>Figma</li>
+              <li>GCP</li><li>Generative AI</li><li>Java</li><li>Spring Boot</li><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Selenium</li><li>AWS</li><li>Figma</li>
             </ul>
           </div>
         </li>
@@ -253,12 +280,30 @@
             A course-planning platform for Queen's students: a Chrome MV3 extension and web
             app that surface GPA trends, offerings, Reddit threads, and professor reviews
             right inside SOLUS. <strong>1,100+ launch-day users</strong>, now
-            <strong>5,400+ students</strong>. I built Redis-backed API rate limiting,
-            Supabase Auth + PostgreSQL row-level security, and a Gemini agent grounded in
-            course-catalog data.
+            <strong>5,400+ students</strong>. As co-founder, I built Redis API rate limiting
+            by user, IP and endpoint, Supabase Auth + PostgreSQL row-level security, and a
+            Gemini RAG pipeline that grounds course recommendations in academic data and reviews.
           </p>
           <ul class="tags">
-            <li>Next.js</li><li>TypeScript</li><li>Redis</li><li>Supabase</li><li>PostgreSQL</li><li>Gemini</li><li>Chrome MV3</li>
+            <li>Next.js</li><li>TypeScript</li><li>Redis</li><li>Supabase</li><li>PostgreSQL</li><li>Gemini RAG</li><li>Chrome MV3</li>
+          </ul>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-head">
+            <span class="feature-eyebrow mono">Featured Project · In progress</span>
+          </div>
+          <h4 class="feature-title">ClinMotion</h4>
+          <p class="feature-desc">
+            A markerless motion-capture pipeline for affordable clinical assessment. Deep-learning
+            pose estimation processes dual-iPhone recordings in <strong>~4.5 min per session</strong>,
+            and an OpenCV/Pose2Sim stage handles automatic video sync, height-based camera calibration,
+            and multi-view triangulation for local 3D reconstruction. OpenSim inverse kinematics then
+            quantifies joint angles, range of motion, and limb symmetry for ACL rehabilitation,
+            backed by <strong>111 automated tests</strong>.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>Deep Learning</li><li>OpenCV</li><li>Pose2Sim</li><li>OpenSim</li><li>Pytest</li>
           </ul>
         </article>
 
